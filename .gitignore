@@ -1,0 +1,40 @@
+.DS_Store
+
+# Build artifacts
+build/
+Build/
+DerivedData/
+*.xcarchive
+*.dSYM
+*.ipa
+
+# Private app folders if accidentally copied
+Expired/
+ExpiredTests/
+ExpiredUITests/
+AppStoreAssets/
+Docs/
+*.xcodeproj/
+*.xcworkspace/
+
+# Private implementation and Apple configuration
+*.swift
+*.storekit
+Info.plist
+*.entitlements
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.cert
+*.p12
+*.p8
+*.pem
+*.key
+
+# Secrets and local configuration
+.env
+.env.*
+secrets/
+Secrets/
+*.secret
+*.secrets
